@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.tudo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    width: 500px;
+    background-color: aqua;
+    margin: 15px auto;
+    padding: auto;
+    border-radius: 15px;
+}
+.pergunta{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 400px;
+    width: 400px;
+    background-color: red;
+    border-radius: 10px;
+}
+#resultado{
+    color: white;
+}
